@@ -1,0 +1,1 @@
+chrome-extension://nimlmejbmnecnaghgmbahmbaddhjbecg/content/content.js
